@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav">
+      <h2 class="logo">MEETME</h2>
+      <ul>
+        <li><a href="#" onclick="showTab('about')">About Me</a></li>
+        <li><a href="#" onclick="showTab('exercise')">Exercise</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="profile-card">
+    <div class="profile-img">
+      <img src="images/profile.jpg" alt="Profile Photo">
+    </div>
+    <div class="profile-content">
+      <div id="about" class="tab-content active">
+        <h1>Your Name</h1>
+        <h3>Junior UI/UX Developer</h3>
+        <p>Hello! This is my profile site running on Servlet + Tomcat.</p>
+      </div>
+
+      <div id="exercise" class="tab-content">
+        <h2>Exercise Links</h2>
+        <div class="exercise-grid">
+          <a href="https://t2-1-jyw4.onrender.com/" target="_blank" class="card">Tuần 2</a>
+          <a href="https://bai03-2fw5.onrender.com/" target="_blank" class="card">Tuần 3</a>
+          <a href="https://t04.onrender.com/" target="_blank" class="card">Tuần 4</a>
+          <a href="https://t05.onrender.com/" target="_blank" class="card">Tuần 5</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
